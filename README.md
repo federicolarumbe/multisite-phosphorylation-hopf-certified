@@ -47,9 +47,9 @@ coefficient. Write c5 = P5 - N5 and c6 = P6 - N6 for the positive and negative c
 | --- | --- | --- | --- | --- | --- |
 | 1 | Delta3 and Delta4 have only positive coefficients, so both are > 0 | 196,405 and 11,753,259 terms | `python3 n2_positivity.py` | `n2_positivity_output.txt` | 30 s |
 | 2 | N6 P5 - N5 P6 has only positive coefficients | 32,130 terms | (same) | (same) | |
-| 3a | T0 = P5 Delta4 - P6 B1, with B1 = c3 Delta3 - c1 c5 Delta2 + c1^3 c6, has exactly 726 negative coefficients | 320,030,570 terms | `python3 t0_slices.py l5 h4` (writes `../T0_negative_terms.json`) | `t0_slices.log`, `T0_negative_terms.json` | 15 min, about 10 GB |
+| 3a | T0 = P5 Delta4 - P6 B1, with B1 = c3 Delta3 - c1 c5 Delta2 + c1^3 c6, has exactly 726 negative coefficients | 320,030,570 terms | `python3 t0_slices.py l5 h4` (writes `../T0_negative_terms.json`) | `t0_slices.log`, `T0_negative_terms.json` | 15 min, fits in 16 GB |
 | 3a' | Same count with a different slicing; identical set of 726 terms | | `python3 t0_slices_crosscheck.py h1 l1` | `t0_slices_crosscheck.log` | 15 min |
-| 3b | Each of the 726 negative terms is dominated by AM-GM pairs of positive terms (each positive term's budget split equally among its users; square roots bounded below by exact rationals), so T0 >= 0. The 726 coefficients are first recomputed by direct convolution, independently of the slicing | | `python3 t0_amgm.py` (reads `../T0_negative_terms.json`) | `t0_amgm.log` | 8 min |
+| 3b | Each of the 726 negative terms is dominated by AM-GM pairs of positive terms (each positive term's budget split equally among its users; square roots bounded below by exact rationals), so T0 >= 0. The 726 coefficients are first recomputed by direct convolution, independently of the slicing | | `python3 t0_amgm.py` (reads `../T0_negative_terms.json`) | `t0_amgm.log` | 9 min, about 12 GB |
 | 4 | Identities: Delta5 = c5 Delta4 - c6 B1, hence P6 Delta5 = (N6 P5 - N5 P6) Delta4 + c6 T0 | | `python3 n2_checker.py` | `n2_checker_output.txt` | 2.5 min |
 | 5 | If p(i w) = 0 then Delta2 Delta5 = w^2 Delta3 Delta4 - c6 Delta3^2 (Vassena's Lemma 5.7) | | (same) | (same) | |
 | - | The ODE rebuilt from an explicit reaction list in SymPy gives the same c1..c6 as the FLINT expansion | | (same) | (same) | |
