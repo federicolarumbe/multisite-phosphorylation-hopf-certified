@@ -1,0 +1,237 @@
+{
+ "network": "3-site sequential distributive phosphorylation cycle, mass action",
+ "species": [
+  "S0",
+  "S1",
+  "S2",
+  "S3",
+  "E",
+  "F",
+  "ES0",
+  "ES1",
+  "ES2",
+  "FS1",
+  "FS2",
+  "FS3"
+ ],
+ "x_equilibrium": {
+  "S0": "4/125",
+  "S1": "37/100",
+  "S2": "7/100",
+  "S3": "19/10",
+  "E": "11",
+  "F": "11/100",
+  "ES0": "13/10",
+  "ES1": "51/100",
+  "ES2": "18",
+  "FS1": "33/500",
+  "FS2": "13",
+  "FS3": "11/250"
+ },
+ "reactions": [
+  {
+   "reactants": {
+    "S0": 1,
+    "E": 1
+   },
+   "products": {
+    "ES0": 1
+   },
+   "k_const": "2625/44",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "ES0": 1
+   },
+   "products": {
+    "S0": 1,
+    "E": 1
+   },
+   "k_const": "10/13",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "ES0": 1
+   },
+   "products": {
+    "S1": 1,
+    "E": 1
+   },
+   "k_const": "200/13",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "S1": 1,
+    "E": 1
+   },
+   "products": {
+    "ES1": 1
+   },
+   "k_const": "4540/407",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "ES1": 1
+   },
+   "products": {
+    "S1": 1,
+    "E": 1
+   },
+   "k_const": "280/17",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "ES1": 1
+   },
+   "products": {
+    "S2": 1,
+    "E": 1
+   },
+   "k_const": "3700/51",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "S2": 1,
+    "E": 1
+   },
+   "products": {
+    "ES2": 1
+   },
+   "k_const": "4/11",
+   "k_slope_in_t": "100/77"
+  },
+  {
+   "reactants": {
+    "ES2": 1
+   },
+   "products": {
+    "S2": 1,
+    "E": 1
+   },
+   "k_const": "0",
+   "k_slope_in_t": "1/18"
+  },
+  {
+   "reactants": {
+    "ES2": 1
+   },
+   "products": {
+    "S3": 1,
+    "E": 1
+   },
+   "k_const": "7/450",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "S1": 1,
+    "F": 1
+   },
+   "products": {
+    "FS1": 1
+   },
+   "k_const": "218000/407",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS1": 1
+   },
+   "products": {
+    "S1": 1,
+    "F": 1
+   },
+   "k_const": "300/11",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS1": 1
+   },
+   "products": {
+    "S0": 1,
+    "F": 1
+   },
+   "k_const": "10000/33",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "S2": 1,
+    "F": 1
+   },
+   "products": {
+    "FS2": 1
+   },
+   "k_const": "376400/77",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS2": 1
+   },
+   "products": {
+    "S2": 1,
+    "F": 1
+   },
+   "k_const": "16/325",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS2": 1
+   },
+   "products": {
+    "S1": 1,
+    "F": 1
+   },
+   "k_const": "37/13",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "S3": 1,
+    "F": 1
+   },
+   "products": {
+    "FS3": 1
+   },
+   "k_const": "6880/209",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS3": 1
+   },
+   "products": {
+    "S3": 1,
+    "F": 1
+   },
+   "k_const": "150",
+   "k_slope_in_t": "0"
+  },
+  {
+   "reactants": {
+    "FS3": 1
+   },
+   "products": {
+    "S2": 1,
+    "F": 1
+   },
+   "k_const": "70/11",
+   "k_slope_in_t": "0"
+  }
+ ],
+ "parameter": "t",
+ "interval": [
+  "69/10",
+  "46/5"
+ ],
+ "claim": "exactly one transversal Hopf crossing (Liu's criterion) for t in the interval"
+}

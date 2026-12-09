@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+*.pkl
+T0_negative_terms_crosscheck.json

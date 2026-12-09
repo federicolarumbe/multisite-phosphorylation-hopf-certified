@@ -1,0 +1,4 @@
+(a) fluxes Rl are steady-state fluxes; rank N = 6, dim ker N = 6 = number of rays
+(a) c1..c6 from the ODE equal the flint coefficients exactly
+(b) Delta5 = c5 Delta4 - c6 B1 and P6 Delta5 = (N6P5 - N5P6) Delta4 + c6 T0: identities hold
+(b) Lemma 5.7 identity: on p(iw) = 0, Delta2 Delta5 = w^2 Delta3 Delta4 - c6 Delta3^2

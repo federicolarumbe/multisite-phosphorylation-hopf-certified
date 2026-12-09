@@ -1,0 +1,5 @@
+negative terms: 726
+dicts ready 99s
+all 726 negative coefficients recomputed by direct convolution: identical
+pairs found 521s; negatives with no pair: 0
+AM-GM certified: 726/726; failures 0; time 521s

@@ -1,0 +1,14 @@
+1. equilibrium for all t: OK
+2. stoichiometric rank 9: OK
+3. Delta8: degree 21, sign at t0 1, at t1 -1, roots in [t0,t1] 1, simple True
+   Hopf parameter t* in [ 0.78360307924302415546686422293754515 , 0.78360307924302415546686422293817624 ]
+4. at t*: c9 > 0 and Delta_1..Delta_7 > 0 (no root on the isolating interval, positive at its end):
+   c9: True
+   Delta1: True
+   Delta2: True
+   Delta3: True
+   Delta4: True
+   Delta5: True
+   Delta6: True
+   Delta7: True
+ACCEPTED: simple Hopf bifurcation of the 3-site cycle at a rational equilibrium

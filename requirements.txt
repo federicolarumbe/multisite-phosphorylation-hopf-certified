@@ -1,0 +1,6 @@
+# Tested with Python 3.13 and these versions (December 2026).
+python-flint==0.9.0
+sympy==1.14.0
+mpmath==1.3.0
+numpy==2.5.3
+scipy==1.18.1

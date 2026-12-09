@@ -1,0 +1,6 @@
+residual at equilibrium: 6.5503158452884236e-15
+t = 0.77: late-time S0 range [8.7, 8.7], relative amplitude 2.013e-09
+residual at equilibrium: 6.5503158452884236e-15
+t = 0.79: late-time S0 range [8.54745, 8.93745], relative amplitude 4.483e-02
+residual at equilibrium: 6.5503158452884236e-15
+t = 0.8: late-time S0 range [8.49754, 9.11856], relative amplitude 7.138e-02

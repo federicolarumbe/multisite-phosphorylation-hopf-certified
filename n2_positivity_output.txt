@@ -1,0 +1,13 @@
+c1: 24 terms, negative coefficients 0, all positive: True
+c2: 207 terms, negative coefficients 0, all positive: True
+c3: 824 terms, negative coefficients 0, all positive: True
+c4: 1556 terms, negative coefficients 0, all positive: True
+c5: 1248 terms, negative coefficients 16, all positive: False
+c6: 400 terms, negative coefficients 112, all positive: False
+Delta1: 24 terms, negative coefficients 0, all positive: True
+Delta2: 2050 terms, negative coefficients 0, all positive: True
+Delta3: 196405 terms, negative coefficients 0, all positive: True
+Delta4: 11753259 terms, negative coefficients 0, all positive: True
+N6*P5 - N5*P6: 32130 terms, negative coefficients 0, all positive: True
+formulas for Delta1..Delta4 equal the Hurwitz determinants: True
+steps 1-2: OK

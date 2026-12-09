@@ -1,0 +1,3 @@
+certified point: l1 analytic B (np.float64(0.01361532896071937), np.float64(12.132789547920751))  finite-difference B (np.float64(0.013615354967147513), np.float64(12.132789547920751))
+Hopf crossings found: 35, supercritical (l1<0): 12, subcritical: 23
+candidate l1 = -0.22787880419145393 omega 0.5293016027442917 index 8
